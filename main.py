@@ -18,3 +18,9 @@ elif distance_mi <= 6:
         print(True)
     else:
         print(False)
+
+else:
+    if has_car or has_ride_share_app:
+        print(True)
+    else:
+        print(False)
