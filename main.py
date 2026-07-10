@@ -12,3 +12,9 @@ elif distance_mi <= 1:
         print(True)
     else:
         print(False)
+
+elif distance_mi <= 6:
+    if has_bike and not is_raining:
+        print(True)
+    else:
+        print(False)
